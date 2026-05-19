@@ -1,0 +1,6 @@
+# Pastas de dependências
+**/node_modules/
+
+# Pastas de build
+[Bb]in/
+[Oo]bj/

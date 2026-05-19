@@ -1,6 +1,9 @@
 # Pastas de dependências
 **/node_modules/
 
-# Pastas de build
-[Bb]in/
-[Oo]bj/
+# Pastas de build (com **/ para alcançar as subpastas do backend)
+**/[Bb]in/
+**/[Oo]bj/
+
+# Configurações locais do Visual Studio (para resolver o problema da pasta .vs)
+**/.vs/
